@@ -24,21 +24,27 @@ Role-based access control
 Each transaction stored as a block
 Blocks connected using hash values
 Ensures tamper-proof data tracking
+
+
 📂 API Modules
 Auth Controller (Login/Register)
 Farmer Controller
 Consumer Controller
 NGO Controller
 Admin Controller
+
 ⚙️ Setup & Run
 Clone the repository
 Configure PostgreSQL database
 Update application.properties
 Run the Spring Boot application
+
 🚧 Challenges Faced
 Implementing hash-based block linking
 Managing JWT authentication with multiple roles
 Ensuring data consistency across transactions
+
+
 📈 Future Improvements
 Frontend integration
 Real blockchain integration (Ethereum/Hyperledger)
